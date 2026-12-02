@@ -16,11 +16,12 @@ minimal_mistakes_skin    : "dark" # "air", "aqua", "contrast", "dark", "dirt", "
 
 # Site Settings
 locale                   : "en-US"
+title                    : "Abdelrahman Emad"
 
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Abdelrahman Emad"
-description              : ".NET Developer & Flutter Developer & Angular Developer"
+description              : "Senior Software Developer | .NET · Angular · SQL Server — Riyadh, Saudi Arabia"
 url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -104,8 +105,8 @@ analytics:
 author:
   name             : "Abdelrahman Emad"
   avatar           : /assets/images/site_data/IMG_3293.JPG # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : ".Net Developer<br>Flutter Developer<br>Angular Developer"
-  location         : "Cairo - Egypt"
+  bio              : "Senior Software Developer<br>.NET · Angular · Flutter"
+  location         : "Riyadh, Saudi Arabia"
   email            : "abdelrahman.emadeldin.ragab@gmail.com"
   links:
     - label: "LinkedIn"
@@ -116,13 +117,7 @@ author:
       url: "https://github.com/AbdoOo20"
     - label: "Whatsapp"
       icon: "fab fa-fw fa-whatsapp-square"
-      url: "https://wa.me/+201018754602"
-    - label: "Facebook"
-      icon: "fab fa-fw fa-facebook-square"
-      url: "https://www.facebook.com/abdo.emad.252832"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/abdo0o_emad"
+      url: "https://wa.me/966563700283"
 
 # Site Footer
 footer:
